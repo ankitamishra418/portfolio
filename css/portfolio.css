@@ -1,0 +1,288 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --primary: #38bdf8;
+    --primary-hover: #0ea5e9;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .2);
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 10px;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Hero */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 0 80px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Buttons */
+.btn-custom {
+    background: var(--primary);
+    color: #000;
+    font-weight: 600;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.btn-custom:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+.btn-outline-light {
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+/* Sections */
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+/* Cards */
+.card-custom {
+    background: var(--card);
+    border: 1px solid rgba(255, 255, 255, .05);
+    border-radius: 16px;
+    color: white;
+    transition: all .3s ease;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(56, 189, 248, 0.2);
+}
+
+.card-custom .card-body {
+    padding: 25px;
+}
+
+/* Skills */
+.skill-badge {
+    background: var(--card);
+    border: 1px solid rgba(255, 255, 255, .08);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    margin: 8px;
+    transition: .3s;
+}
+
+.skill-badge:hover {
+    background: var(--primary);
+    color: #000;
+}
+
+/* Timeline */
+.timeline {
+    border-left: 3px solid var(--primary);
+    padding-left: 25px;
+}
+
+.timeline-item {
+    margin-bottom: 35px;
+}
+
+.timeline-item h5 {
+    margin-bottom: 5px;
+}
+
+.timeline-item p {
+    margin-top: 10px;
+    color: var(--muted);
+}
+
+/* Contact */
+#contact .card-custom {
+    text-align: center;
+}
+
+#contact a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+}
+
+.text-muted-custom {
+    color: var(--muted);
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+
+    .hero {
+        min-height: auto;
+        padding: 120px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    section {
+        padding: 60px 0;
+    }
+
+    .hero {
+        padding: 110px 15px 50px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.3rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .skill-badge {
+        font-size: 14px;
+        padding: 10px 16px;
+        margin: 5px;
+    }
+
+    .timeline {
+        padding-left: 15px;
+    }
+
+    .btn-custom,
+    .btn-outline-light {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .hero h2 {
+        font-size: 1.1rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .skill-badge {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 8px 0;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+}
